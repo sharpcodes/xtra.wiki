@@ -1,5 +1,7 @@
 ## Understanding Spec XML elements
 
+Schema definition can be found [here](https://github.com/sharpcodes/xtra/blob/master/schema/schema.xsd)
+
 * TestSuite : This element is the root of the spec files. A suite is made of one or more testtask nodes.
   *  Mandatory attribute : id
   * Permitted child elements : TestTask
