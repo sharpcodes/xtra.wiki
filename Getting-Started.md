@@ -1,13 +1,13 @@
 # XTRA 
 Xml based Testing for Restful APIs
 
-## Creating and running your test case in 3 easy steps
+### Creating and running your test case in 3 easy steps
 
 **Step1** : Write your test case in an XML format 
 
-**File name**: _example1.xml_
+File name: _example1.xml_
 
-**File location** : _/home/specs_
+File location : _/home/specs_
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
@@ -23,6 +23,7 @@ Xml based Testing for Restful APIs
    </testTask> 
 </testSuite>
 ```
+
 **Step 2** : 
 Run the Xtra engine 
 
@@ -32,8 +33,8 @@ java -jar xtra.jar --spec /home/specs --output /home/results --logs /home/result
 
 **Step 3** : 
 View the results in the output file 
-**File name** : _suite-example1.xml_ (suite-<testSuiteId>.xml) 
-**File location** : _/home/results_
+File name : _suite-example1.xml_ (suite-<testSuiteId>.xml) 
+File location : _/home/results_
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
