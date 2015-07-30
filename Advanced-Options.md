@@ -31,3 +31,5 @@ Running the job
 ```
 java -jar xtra.jar --spec /home/specs --output /home/results --log /home/results/logs --props /home/props/test.properties
 ```
+
+## Accessing values from other test case
