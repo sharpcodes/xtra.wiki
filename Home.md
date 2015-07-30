@@ -1,11 +1,10 @@
-Welcome to the xtra wiki!
 
-XTRA - Xml based Testing for Restful APIs
+### XTRA - Xml based Testing for Restful APIs
 
-Step1 : Write your test case in an XML format 
+**Step1** : Write your test case in an XML format 
 
-File name : example1.xml
-File location : /home/specs
+_File name _: example1.xml
+_File location_ : /home/specs
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
@@ -21,14 +20,14 @@ File location : /home/specs
    </testTask> 
 </testSuite>
 ```
-Step 2 : 
+**Step 2** : 
 Run the Xtra engine 
 
 java -jar xtra.jar --spec /home/specs --output /home/results --logs /home/results/logs
 
-Step 3 : 
+**Step 3** : 
 View the results in the output file 
-File name : suite-example1.xml (suite-<testSuiteId>.xml) 
+_File name_ : suite-example1.xml (suite-<testSuiteId>.xml) 
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
