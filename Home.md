@@ -1,5 +1,5 @@
 
-### XTRA - Xml based Testing for Restful APIs
+ # XTRA - Xml based Testing for Restful APIs
 
 **Step1** : Write your test case in an XML format 
 
