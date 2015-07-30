@@ -1,5 +1,7 @@
+# XTRA 
+Xml based Testing for Restful APIs
 
- # XTRA - Xml based Testing for Restful APIs
+## Creating and running your test case in 3 easy steps
 
 **Step1** : Write your test case in an XML format 
 
