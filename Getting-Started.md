@@ -25,7 +25,7 @@ File location : _/home/specs_
 ```
 
 **Step 2** : 
-Run the Xtra engine 
+Run the Xtra engine (View argument list  [here](https://github.com/sharpcodes/xtra/wiki/Configuration))
 
 ```
 java -jar xtra.jar --spec /home/specs --output /home/results --logs /home/results/logs
