@@ -7,6 +7,7 @@ Step1 : Write your test case in an XML format
 File name : example1.xml
 File location : /home/specs
 
+```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <testSuite id="example1"> 
    <testTask id="testEcho"> 
@@ -19,7 +20,7 @@ File location : /home/specs
      <statusCheck>200</statusCheck> 
    </testTask> 
 </testSuite>
-
+```
 Step 2 : 
 Run the Xtra engine 
 
@@ -29,6 +30,7 @@ Step 3 :
 View the results in the output file 
 File name : suite-example1.xml (suite-<testSuiteId>.xml) 
 
+```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <testSuite id="example1">
   <testTask id="testId1">
@@ -60,3 +62,4 @@ File name : suite-example1.xml (suite-<testSuiteId>.xml)
  </entry>
  </results>
 </testSuite>
+```
