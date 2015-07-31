@@ -17,7 +17,7 @@ File location : _/home/specs_
        <key>accept</key> 
        <value>application/json</value> 
      </header> 
-     <resource>http://echo.jsontest.com/resource> 
+     <resource>http://echo.jsontest.com</resource> 
      <method>get</method> 
      <statusCheck>200</statusCheck> 
    </testTask> 
