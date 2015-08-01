@@ -1,4 +1,4 @@
-## Injecting Properties into Test Cases
+## Accessing Properties into Test Cases
 
 If property files were supplied to the xtra engine during execution, then they are accessible in the test case XML files as follows
  
@@ -31,6 +31,27 @@ Running the job
 ```
 java -jar xtra.jar --spec /home/specs --output /home/results --log /home/results/logs --props /home/props/test.properties
 ```
+
+## Populating Request body
+It's simple to validate APIs that need request body 
+
+```xml
+<testSuite id="example1">
+    <testTask id="testEcho">
+         <header>
+             <key>accept</key>
+             <value>application/json</value>
+         </header>
+<!--Access properties from property files using keys -->
+          <resource>${props:postUrl}</resource>
+            <method>post</method>
+            <body>{name:"blah blah",address:"blah blah"}</body>
+           <!--validate if the post was successful -->
+            <statusCheck>200</statusCheck>
+        </testTask>
+</testSuite>
+```
+
 
 ## Accessing values from other test case
 
@@ -74,4 +95,3 @@ To faciliate such cases, the framework allows for looking up response object fro
 
 
 ```
-
