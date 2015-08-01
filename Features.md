@@ -58,8 +58,9 @@ It's simple to validate APIs that need request body
  ![](https://github.com/sharpcodes/resources/blob/master/images/testsuite-task.jpg)
 
 A testsuite represents a logical grouping of related test cases. Imagine a scenario where a response from one API call is needed to execute a testcase for another API call. 
+
 Ex : Login API followed by  Add to Cart in a retail webservice catalogue. 
-To faciliate such cases, the framework allows for looking up response object from another testCase resource call based on the testCaseId.
+To faciliate such cases, the framework allows for accessing the response object of another testCase based on it's testCaseId.
 
 ```xml
 <testSuite id="cartFlow">
