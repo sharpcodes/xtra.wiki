@@ -1,4 +1,4 @@
-## Accessing Properties into Test Cases
+## Accessing Properties inside the TestCase XML
 
 If property files were supplied to the xtra engine during execution, then they are accessible in the test case XML files as follows
  
