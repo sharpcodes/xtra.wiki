@@ -59,6 +59,7 @@ To faciliate such cases, the framework allows for looking up response object fro
          </header>
          <header>
              <key>loginToken</key>
+            <!--${context:<testCaseId>.<jsonNode>} -->
              <value>${context:login.authToken}</value>
          </header>
 <!--Access properties from property files using keys -->
