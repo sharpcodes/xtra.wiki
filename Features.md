@@ -80,7 +80,7 @@ For this example, we are assuming that a test user is already set up with a know
             <assertion>
                 <expected>testStreet</expected>
                <!----Within a testsuite, the json response object from a resource invocation can be accessed as follows ${context:<testTaskId>.<jsonPath>}---->
-                <actual>${context:testAddress.addresses[0].testStreet}</actual>
+                <actual>${context:testAddress.addresses[0].street}</actual>
         </testTask>
 </testSuite>
 ```
